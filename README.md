@@ -10,16 +10,16 @@ Before engineering I was an educator and teacher trainer for 13 years, which is 
 
 Outside work you'll usually find me with family, tinkering with one of my ideas, or fermenting something. There is always a jar of kombucha, fire cider, or preserved lemon in the making in our kitchen <img src="assets/kitchen-magic.png" alt="a little magic" height="22">. And yes, some days I do wonder whether I should just open a fermentation business instead.
 
-### Things I'm building <img src="assets/building-crystal-ball.png" alt="tools in a crystal ball" height="22">
+<h3>Things I'm building <img src="assets/building-crystal-ball.png" alt="tools in a crystal ball" height="22"></h3>
 
 - **[Jolly Jelly](https://bouncy-buzz.netlify.app/)**: a 2D platformer with 30 levels across six worlds, written in plain JavaScript on a canvas with no game engine, and in a closed test on Google Play. I built it with a team of Claude Code sub-agents and a playtest bot that plays every level after each change. You can play it in your browser.
 - **Memory Corner**: an AI-powered family memory app where parents save photos, voice notes and handwritten notes, and AI turns them into keepsakes, with every AI output clearly labelled. In progress, built with Next.js and Supabase.
 - **[emoji-party](https://github.com/hildakh/emoji-party)**: a small Node.js tool that mixes random emojis into Emoji Kitchen mashups. I connected it to Notion with a Make.com automation that added one as the icon of every new Notion page.
 
-### Tech I use <img src="assets/tech-unicorn.png" alt="unicorn coder" height="22">
+<h3>Tech I use <img src="assets/tech-unicorn.png" alt="unicorn coder" height="22"></h3>
 
 TypeScript, Ruby on Rails, NestJS, React, Next.js, GraphQL, Node.js, Supabase, Tailwind, Claude Code
 
-### Let's connect <img src="assets/elsewhere-butterfly.png" alt="butterfly sparkle" height="22">
+<h3>Let's connect <img src="assets/elsewhere-butterfly.png" alt="butterfly sparkle" height="22"></h3>
 
 I'm based in Dubai and always happy to meet other people who like building things. Reach out any time, even just to say hi. [Grab a coffee chat on my calendar](https://calendar.app.google/bD76pxDRyGhEBCrT8) or find me on [LinkedIn](https://www.linkedin.com/in/hildakhajehamiri/).
