@@ -10,7 +10,7 @@ Before engineering I was an educator and teacher trainer for 13 years, which is 
 
 Outside work you'll usually find me with family, tinkering with one of my ideas, or fermenting something. There is always a jar of kombucha, fire cider, or preserved lemon in the making in our kitchen <img src="assets/kitchen-magic.png" alt="a little magic" height="22">. And yes, some days I do wonder whether I should just open a fermentation business instead.
 
-### Things I'm building
+### Things I'm building <img src="assets/building-crystal-ball.png" alt="tools in a crystal ball" height="22">
 
 - **[Jolly Jelly](https://bouncy-buzz.netlify.app/)**: a 2D platformer with 30 levels across six worlds, written in plain JavaScript on a canvas with no game engine, and in a closed test on Google Play. I built it with a team of Claude Code sub-agents and a playtest bot that plays every level after each change. You can play it in your browser.
 - **Memory Corner**: an AI-powered family memory app where parents save photos, voice notes and handwritten notes, and AI turns them into keepsakes, with every AI output clearly labelled. In progress, built with Next.js and Supabase.
