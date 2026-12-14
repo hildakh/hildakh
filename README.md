@@ -8,7 +8,7 @@ The part I enjoy most is building the tooling that makes everyone around me fast
 
 Before engineering I was an educator and teacher trainer for 13 years, which is partly why I care so much about the human side of software, the connection people have with an app and how it lifts their quality of life. Right now I'm building a few things of my own, below.
 
-Outside work you'll usually find me with family, tinkering with one of my ideas, or fermenting something. There is always a jar of kombucha, fire cider, or preserved lemon in the making in our kitchen <img src="assets/kitchen-teacup-stars.png" alt="a little magic brewing in a cup" height="22">. And yes, some days I do wonder whether I should just open a fermentation business instead.
+Outside work you'll usually find me with family, tinkering with one of my ideas, or fermenting something. There is always a jar of kombucha, fire cider, or preserved lemon in the making in our kitchen <img src="assets/kitchen-magic-teapot.png" alt="a little magic brewing in a teapot" height="22">. And yes, some days I do wonder whether I should just open a fermentation business instead.
 
 ### Things I'm building <img src="assets/kitchen-magic.png" alt="crystal ball with sparkles" height="22">
 
