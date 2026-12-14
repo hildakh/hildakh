@@ -13,6 +13,7 @@ Outside work you'll usually find me with family, tinkering with one of my ideas,
 ### Things I'm building <img src="assets/kitchen-magic.png" alt="crystal ball with sparkles" height="22">
 
 - **Jolly Jelly**: a 2D platformer with 30 levels across six worlds, written in plain JavaScript on a canvas with no game engine, and in a closed test on Google Play. I built it with a team of Claude Code sub-agents and a playtest bot that plays every level after each change. You can [play it in your browser](https://bouncy-buzz.netlify.app/).
+- **Gift Genius**: an AI gift finder where you describe someone and get six gift ideas with shopping links for their country, including the UAE. Built with Next.js, Supabase and OpenAI. You can [try it here](https://gift-genius.netlify.app/).
 - **Memory Corner**: an AI-powered family memory app where parents save photos, voice notes and handwritten notes, and AI turns them into keepsakes, with every AI output clearly labelled. In progress, built with Next.js and Supabase.
 - **emoji-party**: a small Node.js tool that mixes random emojis into Emoji Kitchen mashups. I connected it to Notion with a [Make.com](https://www.make.com/) automation that added one as the icon of every new Notion page. The [code is on GitHub](https://github.com/hildakh/emoji-party).
 
