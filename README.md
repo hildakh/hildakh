@@ -8,9 +8,9 @@ The part I enjoy most is building the tooling that makes everyone around me fast
 
 Before engineering I was an educator and teacher trainer for 13 years, which is partly why I care so much about the human side of software, the connection people have with an app and how it lifts their quality of life. Right now I'm building a few things of my own, below.
 
-Outside work you'll usually find me with family, tinkering with one of my ideas, or fermenting something. There is always a jar of kombucha, fire cider, or preserved lemon in the making in our kitchen <img src="assets/kitchen-magic.png" alt="a little magic" height="22">. And yes, some days I do wonder whether I should just open a fermentation business instead.
+Outside work you'll usually find me with family, tinkering with one of my ideas, or fermenting something. There is always a jar of kombucha, fire cider, or preserved lemon in the making in our kitchen <img src="assets/kitchen-cauldron-stars.png" alt="a little magic bubbling in a pot" height="22">. And yes, some days I do wonder whether I should just open a fermentation business instead.
 
-### Things I'm building <img src="assets/building-crystal-ball.png" alt="tools in a crystal ball" height="22">
+### Things I'm building <img src="assets/kitchen-magic.png" alt="crystal ball with sparkles" height="22">
 
 - **Jolly Jelly**: a 2D platformer with 30 levels across six worlds, written in plain JavaScript on a canvas with no game engine, and in a closed test on Google Play. I built it with a team of Claude Code sub-agents and a playtest bot that plays every level after each change. You can [play it in your browser](https://bouncy-buzz.netlify.app/).
 - **Memory Corner**: an AI-powered family memory app where parents save photos, voice notes and handwritten notes, and AI turns them into keepsakes, with every AI output clearly labelled. In progress, built with Next.js and Supabase.
