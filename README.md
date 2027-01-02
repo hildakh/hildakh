@@ -13,7 +13,7 @@ Outside work you'll usually find me with family, tinkering with one of my ideas,
 ### Building now <img src="assets/kitchen-magic.png" alt="crystal ball with sparkles" height="22">
 
 - **Memory Corner**: a family memory app where parents keep all their memories in one place and AI will help turn them into keepsakes, with every AI output clearly labelled. Built with Next.js and Supabase.
-- **Jolly Jelly**: a 2D platformer with 30 levels across six worlds, written in plain JavaScript on a canvas with no game engine. It passed its closed test and is approved for production on Google Play. I built it with a team of Claude Code sub-agents and a playtest bot that plays every level after each change. You can [play it in your browser](https://bouncy-buzz.netlify.app/).
+- **Jolly Jelly**: a 2D platformer written in plain JavaScript on a canvas with no game engine. Chapter 1 is live with 30 levels across six worlds and Chapter 2 is on the way. I built it with a team of Claude Code sub-agents and a playtest bot that plays every level after each change. It's free with no ads. [Get it on Google Play](https://play.google.com/store/apps/details?id=app.jollyjelly.game) or [play it in your browser](https://jollyjelly.netlify.app/).
 
 ### Built 🪄
 
