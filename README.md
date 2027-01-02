@@ -13,10 +13,10 @@ Outside work you'll usually find me with family, tinkering with one of my ideas,
 ### Building now <img src="assets/kitchen-magic.png" alt="crystal ball with sparkles" height="22">
 
 - **Memory Corner**: a family memory app where parents keep all their memories in one place and AI will help turn them into keepsakes, with every AI output clearly labelled. Built with Next.js and Supabase.
-- **Jolly Jelly**: a 2D platformer written in plain JavaScript on a canvas with no game engine. Chapter 1 is live with 30 levels across six worlds and Chapter 2 is on the way. I built it with a team of Claude Code sub-agents and a playtest bot that plays every level after each change. It's free with no ads. [Get it on Google Play](https://play.google.com/store/apps/details?id=app.jollyjelly.game) or [play it in your browser](https://jollyjelly.netlify.app/).
 
 ### Built 🪄
 
+- **Jolly Jelly**: a 2D platformer with 30 levels across six worlds, written in plain JavaScript on a canvas with no game engine. I built it with a team of Claude Code sub-agents and a playtest bot that plays every level after each change. Chapter 1 is live and free to play with no ads. [Get it on Google Play](https://play.google.com/store/apps/details?id=app.jollyjelly.game&hl=en) or [play it in your browser](https://jollyjelly.netlify.app/).
 - **Gift Genius**: an AI gift finder where you describe someone and get six gift ideas with shopping links for their country, including the UAE. Built with Next.js, Supabase and OpenAI. No longer maintained. The [code is on GitHub](https://github.com/hildakh/gift-genius).
 - **emoji-party**: a small Node.js tool that mixes random emojis into Emoji Kitchen mashups. I connected it to Notion with a [Make.com](https://www.make.com/) automation that added one as the icon of every new Notion page. The [code is on GitHub](https://github.com/hildakh/emoji-party).
 
